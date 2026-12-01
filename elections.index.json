@@ -1,8 +1,47 @@
 {
   "version": 1,
-  "updated": "2026-07-12",
-  "defaultElectionId": "ca-contracosta-2026-06-02-primary",
+  "updated": "2026-11-30",
+  "defaultElectionId": "ca-contracosta-2026-11-03-general",
   "elections": [
+    {
+      "id": "ca-contracosta-2026-11-03-general",
+      "type": "general",
+      "label": "Contra Costa County 2026 General Election Results",
+      "date": "2026-11-03",
+      "county": "Contra Costa",
+      "state": "CA",
+      "grouped": false,
+      "tags": [
+        "contra-costa",
+        "2026"
+      ],
+      "title": "2026 General",
+      "subtitle": "Contra Costa County 2026 General Election Results",
+      "description": "This interactive map displays precinct-level voting results for the Contra Costa County 2026 General Election.",
+      "snapshots": [
+        {
+          "id": "final",
+          "snapshotTypes": [
+            "latest",
+            "final"
+          ],
+          "title": "Final Results",
+          "resultsTimestamp": "2026-11-30T20:18:05Z",
+          "layers": [
+            {
+              "id": "precincts",
+              "type": "precinct",
+              "label": "Precincts",
+              "dataUrl": "elections/ca/contra_costa/2026-11-03-general/election.json",
+              "gisUrl": "elections/ca/contra_costa/2026-11-03-general/precincts.gis.json",
+              "joinField": "sPrecinctID",
+              "labelField": "szPrecinctName",
+              "metadataUrl": "elections/ca/contra_costa/2026-11-03-general/metadata.json"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "ca-contracosta-2026-06-02-primary",
       "type": "primary",

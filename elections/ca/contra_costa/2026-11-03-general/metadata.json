@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "generated": "2026-11-30",
+  "electionId": "ca-contracosta-2026-11-03-general",
+  "source": {
+    "kind": "url",
+    "value": "https://www.contracostavote.gov/november-3-2026-election-results/",
+    "officialSummary": "https://www.contracostavote.gov/wp-content/uploads/ElectionSummaryReportRPT-73.pdf",
+    "precinctResults": "https://results.enr.clarityelections.com/CA/Contra_Costa/127405/387492/json/ALL.json",
+    "contestTotals": "https://results.enr.clarityelections.com/CA/Contra_Costa/127405/387492/json/sum.json",
+    "turnout": "https://results.enr.clarityelections.com/CA/Contra_Costa/127405/387492/json/status.json",
+    "release": "https://results.enr.clarityelections.com/CA/Contra_Costa/127405/387492/json/en/electionsettings.json",
+    "precinctBoundaries": "https://services3.arcgis.com/42Dx6OWonqK9LoEE/arcgis/rest/services/Precinct_Boundary/FeatureServer/0",
+    "boundaryItem": "https://www.arcgis.com/home/item.html?id=ee3aef5707a841119925cdd66121102e"
+  },
+  "coverage": {
+    "contests": 114,
+    "reportingPrecincts": 951,
+    "registeredVoters": 733037,
+    "ballotsCast": 454490,
+    "boundarySelection": "Includes all reporting precincts. The county boundary layer also contains 243 zero-registration polygons outside the final report."
+  }
+}
