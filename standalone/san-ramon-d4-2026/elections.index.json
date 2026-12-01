@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "updated": "2026-11-30",
+  "defaultElectionId": "ca-san-ramon-d4-2026-11-03-general",
+  "elections": [
+    {
+      "id": "ca-san-ramon-d4-2026-11-03-general",
+      "type": "general",
+      "label": "San Ramon City Council District 4 — 2026 General Election",
+      "date": "2026-11-03",
+      "county": "Contra Costa",
+      "state": "CA",
+      "grouped": false,
+      "tags": [
+        "san-ramon",
+        "district-4",
+        "2026"
+      ],
+      "title": "San Ramon City Council District 4",
+      "subtitle": "November 3, 2026 General Election",
+      "description": "Final precinct results for the San Ramon City Council District 4 race in Contra Costa County.",
+      "snapshots": [
+        {
+          "id": "final",
+          "snapshotTypes": [
+            "latest",
+            "final"
+          ],
+          "title": "Final Results",
+          "resultsTimestamp": "2026-11-30T20:18:05Z",
+          "layers": [
+            {
+              "id": "precincts",
+              "type": "precinct",
+              "label": "Precincts",
+              "dataUrl": "election.json",
+              "gisUrl": "precincts.gis.json",
+              "joinField": "sPrecinctID",
+              "labelField": "szPrecinctName",
+              "metadataUrl": "metadata.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

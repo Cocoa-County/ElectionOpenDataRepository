@@ -1,0 +1,281 @@
+{
+  "contests": [
+    {
+      "index": 0,
+      "id": "6712",
+      "label": "CITY OF SAN RAMON MEMBER CITY COUNCIL DISTRICT 4",
+      "voteFor": 1,
+      "choices": [
+        {
+          "index": 0,
+          "id": 0,
+          "label": "MARISOL RUBIO",
+          "votes": 3661
+        },
+        {
+          "index": 1,
+          "id": 1,
+          "label": "JEFFREY JOH",
+          "votes": 3523
+        }
+      ],
+      "areas": {
+        "SRAM101": {
+          "label": "SRAM101",
+          "total": 30,
+          "winner": [
+            0
+          ],
+          "results": [
+            16,
+            14
+          ],
+          "percentage": [
+            0.5333,
+            0.4667
+          ],
+          "registeredVoters": 49,
+          "totalVoters": 30
+        },
+        "SRAM102": {
+          "label": "SRAM102",
+          "total": 337,
+          "winner": [
+            0
+          ],
+          "results": [
+            172,
+            165
+          ],
+          "percentage": [
+            0.5104,
+            0.4896
+          ],
+          "registeredVoters": 632,
+          "totalVoters": 389
+        },
+        "SRAM103": {
+          "label": "SRAM103",
+          "total": 413,
+          "winner": [
+            0
+          ],
+          "results": [
+            225,
+            188
+          ],
+          "percentage": [
+            0.5448,
+            0.4552
+          ],
+          "registeredVoters": 791,
+          "totalVoters": 459
+        },
+        "SRAM105": {
+          "label": "SRAM105",
+          "total": 299,
+          "winner": [
+            0
+          ],
+          "results": [
+            165,
+            134
+          ],
+          "percentage": [
+            0.5518,
+            0.4482
+          ],
+          "registeredVoters": 614,
+          "totalVoters": 334
+        },
+        "SRAM107": {
+          "label": "SRAM107",
+          "total": 1617,
+          "winner": [
+            0
+          ],
+          "results": [
+            847,
+            770
+          ],
+          "percentage": [
+            0.5238,
+            0.4762
+          ],
+          "registeredVoters": 3157,
+          "totalVoters": 1779
+        },
+        "SRAM109": {
+          "label": "SRAM109",
+          "total": 68,
+          "winner": [
+            0
+          ],
+          "results": [
+            36,
+            32
+          ],
+          "percentage": [
+            0.5294,
+            0.4706
+          ],
+          "registeredVoters": 136,
+          "totalVoters": 85
+        },
+        "SRAM114": {
+          "label": "SRAM114",
+          "total": 641,
+          "winner": [
+            1
+          ],
+          "results": [
+            317,
+            324
+          ],
+          "percentage": [
+            0.4945,
+            0.5055
+          ],
+          "registeredVoters": 1150,
+          "totalVoters": 687
+        },
+        "SRAM115": {
+          "label": "SRAM115",
+          "total": 306,
+          "winner": [
+            0
+          ],
+          "results": [
+            160,
+            146
+          ],
+          "percentage": [
+            0.5229,
+            0.4771
+          ],
+          "registeredVoters": 538,
+          "totalVoters": 340
+        },
+        "SRAM118": {
+          "label": "SRAM118",
+          "total": 1235,
+          "winner": [
+            0
+          ],
+          "results": [
+            624,
+            611
+          ],
+          "percentage": [
+            0.5053,
+            0.4947
+          ],
+          "registeredVoters": 2117,
+          "totalVoters": 1403
+        },
+        "SRAM119": {
+          "label": "SRAM119",
+          "total": 576,
+          "winner": [
+            0
+          ],
+          "results": [
+            304,
+            272
+          ],
+          "percentage": [
+            0.5278,
+            0.4722
+          ],
+          "registeredVoters": 916,
+          "totalVoters": 646
+        },
+        "SRAM135": {
+          "label": "SRAM135",
+          "total": 452,
+          "winner": [
+            0
+          ],
+          "results": [
+            239,
+            213
+          ],
+          "percentage": [
+            0.5288,
+            0.4712
+          ],
+          "registeredVoters": 865,
+          "totalVoters": 519
+        },
+        "SRAM136": {
+          "label": "SRAM136",
+          "total": 671,
+          "winner": [
+            1
+          ],
+          "results": [
+            287,
+            384
+          ],
+          "percentage": [
+            0.4277,
+            0.5723
+          ],
+          "registeredVoters": 1270,
+          "totalVoters": 755
+        },
+        "SRAM137": {
+          "label": "SRAM137",
+          "total": 424,
+          "winner": [
+            0
+          ],
+          "results": [
+            216,
+            208
+          ],
+          "percentage": [
+            0.5094,
+            0.4906
+          ],
+          "registeredVoters": 875,
+          "totalVoters": 480
+        },
+        "SRAM140": {
+          "label": "SRAM140",
+          "total": 70,
+          "winner": [
+            1
+          ],
+          "results": [
+            27,
+            43
+          ],
+          "percentage": [
+            0.3857,
+            0.6143
+          ],
+          "registeredVoters": 146,
+          "totalVoters": 78
+        },
+        "SRAM141": {
+          "label": "SRAM141",
+          "total": 45,
+          "winner": [
+            0
+          ],
+          "results": [
+            26,
+            19
+          ],
+          "percentage": [
+            0.5778,
+            0.4222
+          ],
+          "registeredVoters": 73,
+          "totalVoters": 50
+        }
+      }
+    }
+  ]
+}
